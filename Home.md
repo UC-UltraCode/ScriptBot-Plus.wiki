@@ -1,1 +1,1 @@
-Welcome to the ScriptBot-Plus wiki!
+Learn how to use this tool by accessing [ScriptBot+ documentation](https://docs.ultracode.org/robots/scriptbot+).
