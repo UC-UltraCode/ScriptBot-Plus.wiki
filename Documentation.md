@@ -1,0 +1,1 @@
+Learn how to use this tool by accessing [ScriptBot+ Documentation](https://docs.ultracode.org/robots/scriptbot+)
